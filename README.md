@@ -80,8 +80,16 @@ not MSYS `/c/...` paths.
   still needed.
 - The public repo contains no secrets, credentials, model weights, or bundled
   binaries. It also does not include the Genshin or Big Buck Bunny sample videos.
-- No license file is included. Public visibility is not the same as a reuse
-  license; add one explicitly if you want others to use or modify the code.
+## License
+
+MIT. Copyright (c) 2026 sorheimbuild. You may use, modify, and distribute the
+code, including commercially, provided you keep the copyright and permission
+notice (`LICENSE`). That notice is the acknowledgment requirement. There is no
+warranty; see `LICENSE` for the full text.
+
+This applies to the original code and documentation here. Third-party tools,
+models, sample media, and dependencies are not included and remain under their
+own licenses.
 
 ## Documentation
 
