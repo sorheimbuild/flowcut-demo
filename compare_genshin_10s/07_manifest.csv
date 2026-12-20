@@ -1,0 +1,8 @@
+method,file,status,engine,notes
+Original,01_original_60fps.mp4,done,copy,source 60fps control
+Blend,02_blend_120fps.mp4,done,ffmpeg blend,fast CPU method
+MCI,03_mci_120fps.mp4,done,ffmpeg mci,slow CPU method
+RIFE,04_rife_120fps.mp4,done,RIFE GPU,AI method on GTX 1650
+Router mixed,05_router_mixed_120fps.mp4,done,hybrid,RIFE high / blend low per 2s
+Dual triage,06_dual_triage_120fps.mp4,done,dual,both candidates + fast triage
+Summary,09_speed_size_table.txt,done,,all 1200 frames / 10s / 120fps / 1 audio

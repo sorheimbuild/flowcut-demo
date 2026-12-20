@@ -1,0 +1,12 @@
+Genshin 10s comparison — speed/size table
+Input: 10s excerpt from 30-40s, 1920x1080 60fps, with audio.
+Times are wall-clock for one run each; MCI is the slow one.
+
+01_original_60fps.mp4: 0.0s, 9.79 MB
+02_blend_120fps.mp4: 37.4s, 10.98 MB
+03_mci_120fps.mp4: 472.9s, 12.27 MB
+04_rife_120fps.mp4: 127.0s, 11.58 MB
+05_router_mixed_120fps.mp4: 195.3s, 11.27 MB
+06_dual_triage_120fps.mp4: 183.8s, 11.44 MB
+
+All outputs 1200 frames / 10.0s / 120fps / 1 audio: True

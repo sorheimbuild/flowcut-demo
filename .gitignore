@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Media and large benchmark artifacts
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.zip
+*.7z
+*.rar
+
+# Model binaries / executables / dependencies
+*.exe
+*.dll
+*.so
+*.dylib
+*.msi
+*.zip
+
+# Benchmark and local metadata
+/bench/
+/bench_inputs/
+/bench_outputs/
+/bench_logs/
+/comparison/
+/yt_probe.json
+/STATUS.json
+/compare_rife_2s.jpg
+/bbb*.mp4
+/compare_genshin_10s/*.mp4
+
+# Git/OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.git/
+
+# Internal drafts/citation ledgers
+research/*.draft.md
+research/.citations/
